@@ -1,0 +1,37 @@
+Click from wall to wall and the lights hang. No curves, no arrays, no set-up: every click adds a point, and the line sags between them as a real one does.
+
+**Six styles.** Bulbs for the beer garden, fairy lights, paper lanterns, icicle lights for the eaves, bunting, and fir garlands with small lights. Or only the cable.
+
+**Trees and poles.** Select a tree and press *Wind Around Selected*: the line winds around it from bottom to top.
+
+**They play.** Let the lights twinkle or run along the line. No keyframes needed.
+
+### What's included
+
+- Slack, spacing, size, colours and brightness: change them at any time
+- Warm white, cold white, Christmas colours, party, pastel or your own colour
+- Hang along curves or selected edges
+- *Same for All Selected* for a whole street
+- *Make Plain Mesh* when you want to model on by hand
+
+### How to use it
+
+1. Open the sidebar in the 3D Viewport (N) and choose the *Lights* tab.
+2. Press *Hang by Clicking* and click from point to point. Enter finishes, Space begins a new line.
+3. Change the style and the settings.
+
+### Good to know
+
+- The lamps glow, but in Eevee they light up their surroundings only a little. For a bright wall add some light objects, as in the picture of the house.
+- The lines do not notice objects between two points. Click one more point there.
+- The points cannot be moved later. Delete the line and click again.
+- A fir garland has about 2,500 faces per metre. Use Detail 1 in the background.
+- Sizes assume that your scene is in real units: 1 Blender unit is 1 m at the default unit scale.
+
+The house, roof, door, windows and people in the picture are from our free add-ons Roofs, Doors and Windows, and Scale People. They are not included, and neither is the tree.
+
+Free for personal and commercial work.
+
+Guide, source and help: https://github.com/magfg2020-sudo/string-lights
+
+The code was written with the help of AI and tested in Blender 4.2 LTS and 5.2 LTS. No internet connection is used.

@@ -1,0 +1,11 @@
+schema_version = "1.0.0"
+id = "string_lights"
+version = "1.0.0"
+name = "String Lights and Garlands"
+tagline = "Click from wall to wall and the lights hang"
+maintainer = "Silhouette People"
+type = "add-on"
+website = "https://github.com/magfg2020-sudo/string-lights"
+tags = ["Add Mesh", "Modeling", "Object"]
+blender_version_min = "4.2.0"
+license = ["SPDX:GPL-3.0-or-later"]
