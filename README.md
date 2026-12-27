@@ -45,6 +45,8 @@ Set *Play* to *Twinkle* or *Running* and the lights move when you play the anima
 
 The other things in the picture come from free add-ons too: [Roofs](https://github.com/magfg2020-sudo/roofs), [Doors and Windows](https://github.com/magfg2020-sudo/doors-windows) and [Scale People](https://github.com/magfg2020-sudo/scale-people). More of them: [Railings and Fences](https://github.com/magfg2020-sudo/railings-fences) and [Books on Shelves](https://github.com/magfg2020-sudo/books-on-shelves).
 
+Want to build it with Geometry Nodes? [String lights and hanging cables](https://magfg2020-sudo.github.io/people-silhouettes/string-lights.html), with a free .blend file.
+
 ## Tests
 
 `bash test/run.sh` builds the zip and runs all tests in two Blender versions, with real mouse clicks. The paths to Blender are at the top of `run.sh`.
