@@ -43,7 +43,7 @@ Set *Play* to *Twinkle* or *Running* and the lights move when you play the anima
 - Put your own material in the slots (wire, light, cloth, green) and it stays when you change settings.
 - Sizes assume real units: 1 Blender unit is 1 m at the default unit scale.
 
-The other things in the picture come from free add-ons too: [Roofs](https://github.com/magfg2020-sudo/roofs), [Doors and Windows](https://github.com/magfg2020-sudo/doors-windows) and [Scale People](https://github.com/magfg2020-sudo/scale-people). More of them: [Railings and Fences](https://github.com/magfg2020-sudo/railings-fences) and [Books on Shelves](https://github.com/magfg2020-sudo/books-on-shelves). New: [Paths and Paving](https://github.com/magfg2020-sudo/paths-paving) lays cobbles, bricks and slabs.
+The other things in the picture come from free add-ons too: [Roofs](https://github.com/magfg2020-sudo/roofs), [Doors and Windows](https://github.com/magfg2020-sudo/doors-windows) and [Scale People](https://github.com/magfg2020-sudo/scale-people). More of them: [Railings and Fences](https://github.com/magfg2020-sudo/railings-fences) and [Books on Shelves](https://github.com/magfg2020-sudo/books-on-shelves). New: [Paths and Paving](https://github.com/magfg2020-sudo/paths-paving) lays cobbles, bricks and slabs. New: [Curtains and Blinds](https://github.com/magfg2020-sudo/curtains-blinds) hangs curtains at your windows.
 
 Want to build it with Geometry Nodes? [String lights and hanging cables](https://magfg2020-sudo.github.io/people-silhouettes/string-lights.html), with a free .blend file.
 
